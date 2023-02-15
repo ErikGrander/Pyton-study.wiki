@@ -1,0 +1,1 @@
+Welcome to the Pyton-study wiki!I am intensively studying the Python language. If someone is ready to study it together, I will be glad to communicate!
